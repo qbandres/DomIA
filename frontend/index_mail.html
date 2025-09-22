@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Ejercicio de Correo</title>
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="script.js"></script>
+</head>
+<body>
+  <div class="container-mail">
+    <h1>Ejercicio de Correo</h1>
+    <p>Haz clic en los elementos que consideres sospechosos:</p>
+
+    <div class="mail-box">
+      <!-- Cabecera -->
+      <div class="mail-header">
+        <div class="item" data-id="email">
+          De: soporte@paypa1.com 📌
+        </div>
+        <div>
+          Para: cliente@ejemplo.com
+        </div>
+        <div class="item" data-id="urgent_text">
+          Asunto: ⚠️ Último aviso: tu cuenta será bloqueada en 24h 📌
+        </div>
+      </div>
+
+      <!-- Cuerpo -->
+      <div class="mail-body">
+        <p>Estimado cliente,</p>
+        <p>
+          Hemos detectado actividad sospechosa en tu cuenta.  
+          Para mantenerla activa, es necesario que verifiques tu identidad de inmediato.
+        </p>
+
+        <p class="item" data-id="link">
+          Ingresa aquí: <a href="#">https://paypal.com</a> 📌
+        </p>
+
+        <p class="item" data-id="attachment">
+          Adjunto: Factura_Seguridad.pdf.exe 📌
+        </p>
+
+        <p class="item" data-id="spoofed_domain">
+          Haz clic aquí para verificar tu cuenta: 
+          <a href="http://malicioso-verificacion.com">https://paypal.com</a> 📌
+        </p>
+
+        <!-- Elementos NO phishing (distractores) -->
+        <p>
+          Si ya verificaste tu cuenta recientemente, puedes ignorar este mensaje.
+        </p>
+        <p>
+          Gracias por tu preferencia,  
+          <br>Equipo de Atención al Cliente – PayPal
+        </p>
+        <p>
+          📞 Atención telefónica: 0800-123-456 (Lun-Sab, 9am – 6pm)
+        </p>
+      </div>
+    </div>
+
+    <button onclick="enviarRespuestas('mail')">Enviar respuestas</button>
+    <div id="feedback"></div>
+  </div>
+</body>
+</html>

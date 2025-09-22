@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Banco XYZ - Servicios en Línea</title>
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="script.js"></script>
+</head>
+<body>
+  <header>
+    <h1>Banco XYZ</h1>
+    <nav>
+      <a href="#">Inicio</a>
+      <a href="#">Cuentas</a>
+      <a href="#">Inversiones</a>
+      <a href="#">Préstamos</a>
+      <a href="#">Contacto</a>
+    </nav>
+  </header>
+
+  <div class="banner">
+    Bienvenido a Banco XYZ Online
+  </div>
+
+  <div class="container">
+    <!-- Contenido principal -->
+    <div class="main">
+      <h2>Últimas noticias</h2>
+      <p>Banco XYZ refuerza su seguridad en línea con nuevas medidas.</p>
+
+      <!-- 🔸 Enlace sospechoso -->
+      <p class="item" data-id="fake_url">
+        <strong>Acceso seguro:</strong> 
+        <a href="http://secure-bancoxyz-login.com">http://secure-bancoxyz-login.com</a> 
+        <span class="item" data-id="fake_lock">🔒</span>
+      </p>
+
+      <!-- 🔸 Oferta sospechosa -->
+      <div class="promo item" data-id="too_good_offer">
+        🎁 Obtén un bono exclusivo de $500 validando tu cuenta ahora
+      </div>
+    </div>
+
+    <!-- Barra lateral -->
+    <div class="sidebar">
+      <!-- 🔸 Formulario sospechoso -->
+      <div class="box item" data-id="form_extra">
+        <h3>Acceso rápido</h3>
+        <form>
+          <div class="field">
+            <label for="user">Usuario</label>
+            <input type="text" id="user">
+          </div>
+          <div class="field">
+            <label for="password">Contraseña</label>
+            <input type="password" id="password">
+          </div>
+          <div class="field">
+            <label for="doc">Número de tarjeta</label>
+            <input type="text" id="doc">
+          </div>
+          <button type="button" class="btn item" data-id="fake_button">Validar cuenta</button>
+        </form>
+      </div>
+
+      <!-- 🔸 Dominio falso -->
+      <div class="box item" data-id="spoofed_domain">
+        <h3>Soporte</h3>
+        <p>¿Problemas con tu cuenta? Escríbenos a 
+          <a href="mailto:soporte@banxco-xyz.com">soporte@banxco-xyz.com</a>
+        </p>
+      </div>
+    </div>
+  </div>
+
+  <button onclick="enviarRespuestas('web')">Enviar respuestas</button>
+  <div id="feedback"></div>
+</body>
+</html>
